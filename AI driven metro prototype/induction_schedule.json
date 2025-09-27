@@ -1,0 +1,275 @@
+{
+  "summary": {
+    "generated_at": "2025-09-27T11:35:48.793059",
+    "optimization_status": "Optimal",
+    "total_score": 14.322,
+    "execution_time_seconds": 0.05,
+    "trainsets_inducted": 21,
+    "trainsets_standby": 4,
+    "trainsets_maintenance": 0
+  },
+  "induction_list": [
+    {
+      "trainset_id": "TS016",
+      "score": 0.770413237569666,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.5216529502786641,
+      "branding_score": 0.5,
+      "efficiency_score": 0.95,
+      "reasons": [
+        "Approaching maintenance interval",
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS025",
+      "score": 0.7645255750156335,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.498102300062534,
+      "branding_score": 0.5,
+      "efficiency_score": 0.95,
+      "reasons": [
+        "High mileage (16.3% above average)",
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS020",
+      "score": 0.74529097685331,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.46116390741323987,
+      "branding_score": 0.5,
+      "efficiency_score": 0.9,
+      "reasons": [
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS011",
+      "score": 0.73,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.4,
+      "branding_score": 0.5,
+      "efficiency_score": 0.9,
+      "reasons": [
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS021",
+      "score": 0.70884898247028,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.45253878702397743,
+      "branding_score": 0.5,
+      "efficiency_score": 0.7285714285714285,
+      "reasons": [
+        "High mileage (10.5% above average)",
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS010",
+      "score": 0.7058333333333333,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.38333333333333336,
+      "branding_score": 0.5,
+      "efficiency_score": 0.8,
+      "reasons": [
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS008",
+      "score": 0.6966666666666667,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.4666666666666667,
+      "branding_score": 0.5,
+      "efficiency_score": 0.65,
+      "reasons": [
+        "Approaching maintenance interval",
+        "No branding contracts",
+        "Suboptimal stabling position"
+      ]
+    },
+    {
+      "trainset_id": "TS012",
+      "score": 0.6966666666666667,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.4666666666666667,
+      "branding_score": 0.5,
+      "efficiency_score": 0.65,
+      "reasons": [
+        "Approaching maintenance interval",
+        "No branding contracts",
+        "Suboptimal stabling position"
+      ]
+    },
+    {
+      "trainset_id": "TS002",
+      "score": 0.6858333333333333,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.18333333333333332,
+      "branding_score": 0.5,
+      "efficiency_score": 0.95,
+      "reasons": [
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS009",
+      "score": 0.6841666666666667,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.4166666666666667,
+      "branding_score": 0.5,
+      "efficiency_score": 0.65,
+      "reasons": [
+        "No branding contracts",
+        "Suboptimal stabling position",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS003",
+      "score": 0.6747619047619048,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.3333333333333333,
+      "branding_score": 0.5,
+      "efficiency_score": 0.7071428571428571,
+      "reasons": [
+        "No branding contracts"
+      ]
+    },
+    {
+      "trainset_id": "TS019",
+      "score": 0.6733199674353972,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.4247084411701608,
+      "branding_score": 0.5,
+      "efficiency_score": 0.5857142857142856,
+      "reasons": [
+        "No branding contracts"
+      ]
+    },
+    {
+      "trainset_id": "TS017",
+      "score": 0.6696750810365637,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.17584318128911225,
+      "branding_score": 0.5,
+      "efficiency_score": 0.8785714285714286,
+      "reasons": [
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS022",
+      "score": 0.6691716452557991,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.4252580095946248,
+      "branding_score": 0.5,
+      "efficiency_score": 0.5642857142857143,
+      "reasons": [
+        "High mileage (11.7% above average)",
+        "No branding contracts"
+      ]
+    },
+    {
+      "trainset_id": "TS024",
+      "score": 0.6629604917815786,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.211841967126314,
+      "branding_score": 0.5,
+      "efficiency_score": 0.8,
+      "reasons": [
+        "High mileage (15.7% above average)",
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS023",
+      "score": 0.6584460802821136,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.3023557496998827,
+      "branding_score": 0.5,
+      "efficiency_score": 0.6642857142857143,
+      "reasons": [
+        "High mileage (13.8% above average)",
+        "No branding contracts"
+      ]
+    },
+    {
+      "trainset_id": "TS004",
+      "score": 0.6508333333333334,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.08333333333333333,
+      "branding_score": 0.5,
+      "efficiency_score": 0.9,
+      "reasons": [
+        "No branding contracts",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS001",
+      "score": 0.6508333333333333,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.2833333333333333,
+      "branding_score": 0.5,
+      "efficiency_score": 0.65,
+      "reasons": [
+        "No branding contracts",
+        "Suboptimal stabling position",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS014",
+      "score": 0.6502186813487771,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.2580175825379654,
+      "branding_score": 0.5,
+      "efficiency_score": 0.6785714285714286,
+      "reasons": [
+        "No branding contracts",
+        "Suboptimal stabling position",
+        "Needs cleaning"
+      ]
+    },
+    {
+      "trainset_id": "TS005",
+      "score": 0.6153571428571428,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.25,
+      "branding_score": 0.5,
+      "efficiency_score": 0.5142857142857142,
+      "reasons": [
+        "No branding contracts"
+      ]
+    },
+    {
+      "trainset_id": "TS018",
+      "score": 0.5579777049193155,
+      "reliability_score": 1.0,
+      "maintenance_score": 0.1347679625344051,
+      "branding_score": 0.5,
+      "efficiency_score": 0.37142857142857144,
+      "reasons": [
+        "No branding contracts"
+      ]
+    }
+  ],
+  "constraint_violations": [],
+  "details": {
+    "service_readiness": "21/18 required",
+    "maintenance_utilization": "0/7 capacity"
+  }
+}
